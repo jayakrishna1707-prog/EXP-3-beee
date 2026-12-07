@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | | **Reg. No.:** | |
-|---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Name: Sri jayakrishna E** | | **Reg. No.: 212225240158** | |
+|---|---|--|---|
+| **Date: 30.11.2026** | | **Batch / Section: 26ODJ108** | |
 
 ---
 
@@ -43,59 +43,56 @@ To control the status of the given lamp by using two-way switches.
 8. Screw the accessories on the board and switch on the supply.
 9. Test the circuit for all possible combinations of switch positions.
 
-## A. DIRECT CONNECTION
+## A. DIRECT CONNECTION   
 
-### Circuit diagram
 
-*[ Insert the direct connection circuit diagram here ]*
 
-**Figure 1:** Staircase wiring – direct connection
 
-### Tabulation 1: Truth table – direct connection
 
-*Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
 
-| S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
-|:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+
+
+
+<img width="1226" height="1280" alt="WhatsApp Image 2026-11-29 at 5 56 37 PM" src="https://github.com/user-attachments/assets/458db66c-c2eb-4724-b761-c3521cea2692" />
 
 ## B. CROSS CONNECTION
 
-### Circuit diagram
 
-*[ Insert the cross connection circuit diagram here ]*
 
-**Figure 2:** Staircase wiring – cross connection
 
-### Tabulation 2: Truth table – cross connection
 
-*Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
 
-| S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
-|:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+
+
+
+
+<img width="1055" height="946" alt="WhatsApp Image 2026-11-29 at 5 56 38 PM" src="https://github.com/user-attachments/assets/2307e347-4cf2-4637-a0b7-ff50159422ca" />
 
 ## SIMULATION USING PROTEUS
 
-Build both the direct and cross connection circuits in Proteus using an AC source, two SPDT switches and a lamp. Run the simulation for each switch combination and paste screenshots showing the lamp ON and OFF states.
+
+
+
+
+
+
+
+
 
 ### A. Direct connection – simulation
-
-*[ Paste the Proteus direct connection simulation screenshot here ]*
-
-**Figure 3:** Proteus simulation – direct connection
+<img width="1453" height="620" alt="EXP 3 EXNOR" src="https://github.com/user-attachments/assets/7301b2d3-ed02-4ee4-a96c-1d9e49e2d9cf" />
 
 ### B. Cross connection – simulation
 
-*[ Paste the Proteus cross connection simulation screenshot here ]*
 
-**Figure 4:** Proteus simulation – cross connection
+
+
+
+
+
+
+
+<img width="1078" height="526" alt="EXP 3 EXOR" src="https://github.com/user-attachments/assets/c1b6afef-cc96-49a6-8c70-068864210c53" />
 
 ## RESULT
 
